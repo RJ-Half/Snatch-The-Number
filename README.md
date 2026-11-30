@@ -1,5 +1,6 @@
 # Snatch The Number
 Game ini dibuat dalam bahasa C++ dengan memanfaatkan library ncurses. Sedikit mirip dengan game ular lama namun memiliki 2 pemain dimana para pemain saling bersaing untuk berebut makanan dan mencuri bagian tubuh lawan.  
+Permainan berjalan sepenuhnya di terminal dan menggunakan ncurses untuk menggambar arena serta membaca input kedua pemain secara bersamaan. Dengan demikian, game ini hanya membutuhkan compiler C++ dan library ncurses untuk dijalankan.
 
 Arsitektur Modular:  
   
